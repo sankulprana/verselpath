@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<script defer src="/_vercel/insights/script.js"></script>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -114,6 +113,42 @@
             background: #f0f0f0;
         }
 
+        /* Survey CTA */
+        .survey-section {
+            padding: 3rem 1rem;
+            text-align: center;
+            background: #ffffff;
+        }
+
+        .survey-heading {
+            color: #1e293b;
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .btn-survey {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: #2563eb;
+            color: #ffffff;
+            padding: 0.85rem 2rem;
+            border-radius: 999px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.25s ease, transform 0.25s ease;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+        }
+
+        .btn-survey:hover {
+            background: #1d4ed8;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
         /* Features Section */
         .features-section {
             padding: 5rem 0;
@@ -220,6 +255,15 @@
             .section-title {
                 font-size: 2rem;
             }
+
+            .survey-heading {
+                font-size: 1.15rem;
+            }
+
+            .btn-survey {
+                width: 100%;
+                max-width: 320px;
+            }
         }
     </style>
 </head>
@@ -269,6 +313,21 @@
                     </a>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="survey-section">
+        <div class="container d-flex flex-column align-items-center">
+            <h2 class="survey-heading">Help us improve by taking this survey</h2>
+            <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSe0z6cgiqiKpTaY5P3Ety3RWMZ2Z9MXER2id9Ef83ytEoFezg/viewform"
+                class="btn-survey"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="bi bi-clipboard-check"></i>
+                Take Survey
+            </a>
         </div>
     </section>
 
