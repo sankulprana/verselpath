@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+ENV/
+env/
+.env
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Vercel configuration/cache
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
